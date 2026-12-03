@@ -7,10 +7,10 @@
 
 ## 1. English (en-US) — Default
 
-- **Title (28/30)**:
-  `LocalSignage: Signage Player`
+- **Title (29/30)**:
+  `LocalSignage: Digital Signage`
 - **Short Description (78/80)**:
-  `Offline digital signage player for Android TV & tablets. No cloud, 100% local.`
+  `Offline signage player, kiosk & menu board for Android tablets & TV. No cloud.`
 - **Full Description**: 详见 [`docs/GOOGLE_PLAY_STORE_LISTING_EN.md`](GOOGLE_PLAY_STORE_LISTING_EN.md)
 
 ---

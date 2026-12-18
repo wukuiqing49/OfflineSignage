@@ -1,0 +1,8 @@
+{
+  "apps": {
+    "Local Signage": {
+      "packageName": "com.wkq.localsignage",
+      "defaultLocale": "en-US"
+    }
+  }
+}

@@ -7,6 +7,7 @@ import android.util.Log
 import com.devhub.sdk.AnalyticsMode
 import com.devhub.sdk.DevHub
 import com.devhub.sdk.DevHubConfig
+import com.wkq.google.firebase.GoogleFirebaseManager
 
 /** Optional install/daily-active statistics with device and locale metadata. */
 object GoogleCommercialManager {
@@ -23,6 +24,9 @@ object GoogleCommercialManager {
         preferences = context.applicationContext.getSharedPreferences(
             "local_signage_analytics", Context.MODE_PRIVATE
         )
+        val effectiveCollectionEnabled =
+            preferences?.getBoolean(CONSENT_KEY, config.defaultCollectionEnabled) == true
+        GoogleFirebaseManager.setAnalyticsCollectionEnabled(effectiveCollectionEnabled)
         if (!config.enabled || config.apiUrl.isBlank() || config.appKey.isBlank()) return
         try {
             val sdk = DevHub.initialize(
@@ -31,7 +35,7 @@ object GoogleCommercialManager {
                     apiUrl = config.apiUrl,
                     appKey = config.appKey,
                     storageNamespace = "local_signage",
-                    collectionEnabled = preferences?.getBoolean(CONSENT_KEY, config.defaultCollectionEnabled) == true,
+                    collectionEnabled = effectiveCollectionEnabled,
                     analyticsMode = AnalyticsMode.CORE_ONLY,
                     collectDeviceInfo = true,
                     collectLocale = true,
@@ -56,16 +60,22 @@ object GoogleCommercialManager {
         val sdk = client ?: run { onComplete(false); return }
         // Persist withdrawal before clearing the SDK queue, including offline withdrawals.
         preferences?.edit { putBoolean(CONSENT_KEY, enabled) }
+        GoogleFirebaseManager.setAnalyticsCollectionEnabled(enabled)
+        if (!enabled) {
+            GoogleFirebaseManager.resetAnalyticsData()
+        }
         try {
             sdk.setCollectionEnabled(enabled) { result ->
                 if (enabled && !result.successful) {
                     preferences?.edit { putBoolean(CONSENT_KEY, false) }
                     sdk.setCollectionEnabled(false)
+                    GoogleFirebaseManager.setAnalyticsCollectionEnabled(false)
                 }
                 onComplete(result.successful)
             }
         } catch (_: Exception) {
             preferences?.edit { putBoolean(CONSENT_KEY, false) }
+            GoogleFirebaseManager.setAnalyticsCollectionEnabled(false)
             Log.w(TAG, "COLLECTION_UPDATE_FAILED")
             onComplete(false)
         }

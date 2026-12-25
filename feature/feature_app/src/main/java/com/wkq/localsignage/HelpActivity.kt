@@ -1,10 +1,12 @@
 package com.wkq.localsignage
 
 import android.content.res.Configuration
+import com.wkq.google.GoogleKit
 import com.wkq.localsignage.feature.app.databinding.ActivityHelpBinding
 
 class HelpActivity : SignageActivity<ActivityHelpBinding>() {
     override fun initView() {
+        GoogleKit.firebase.logEvent("help_screen_opened")
         binding.helpGroups.adaptTwoColumns()
         binding.toolbar.wrapTitle()
         enableEdgeToEdgeSystemBars()

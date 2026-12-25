@@ -171,4 +171,5 @@
     <string name="help_display_home_description">Sur un écran dédié, choisissez Local Signage comme application d’accueil par défaut. Le bouton Accueil ouvrira alors Local Signage. Après le démarrage et le déverrouillage, le système peut ouvrir l’application et reprendre la lecture si cette option est activée. Pour retrouver l’accueil précédent, changez l’application d’accueil dans les paramètres système. Les appareils gérés peuvent limiter ce choix.</string>
     <string name="help_display_home_action">Application d’accueil</string>
     <string name="help_background_settings_action">Démarrage et arrière-plan</string>
+  <string name="pairing_preview_demo">Aperçu démo</string>
 </resources>

@@ -167,4 +167,5 @@
     <string name="help_display_home_description">専用端末では、Local Signage を標準のホームアプリに設定できます。ホームボタンで本アプリが開きます。起動してロックを解除するとシステムが本アプリを開き、起動時の再生再開が有効なら表示を再開できます。元のホーム画面に戻すには、システム設定でホームアプリを変更してください。管理対象端末では選択が制限される場合があります。</string>
     <string name="help_display_home_action">ホームアプリの設定</string>
     <string name="help_background_settings_action">自動起動とバックグラウンド</string>
+  <string name="pairing_preview_demo">デモをプレビュー</string>
 </resources>

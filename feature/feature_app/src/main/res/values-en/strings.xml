@@ -171,4 +171,5 @@
     <string name="help_display_home_description">On a dedicated display, choose Local Signage as the default Home app. The Home button will then open Local Signage. After startup and unlock, the system can open it and restore playback when resume on startup is enabled. To use the previous launcher again, change the default Home app in system settings. Managed devices may restrict this choice.</string>
     <string name="help_display_home_action">Home app settings</string>
     <string name="help_background_settings_action">Background and startup settings</string>
+  <string name="pairing_preview_demo">Preview demo</string>
 </resources>

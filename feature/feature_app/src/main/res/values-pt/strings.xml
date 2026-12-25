@@ -171,4 +171,5 @@
     <string name="help_display_home_description">Em uma tela dedicada, escolha o Local Signage como aplicativo de início padrão. O botão Início abrirá o Local Signage. Após iniciar e desbloquear o dispositivo, o sistema poderá abrir o aplicativo e retomar a reprodução se essa opção estiver ativada. Para voltar à tela inicial anterior, altere o aplicativo de início nas configurações do sistema. Dispositivos gerenciados podem restringir essa escolha.</string>
     <string name="help_display_home_action">Aplicativo de início</string>
     <string name="help_background_settings_action">Inicialização e segundo plano</string>
+  <string name="pairing_preview_demo">Ver demonstração</string>
 </resources>

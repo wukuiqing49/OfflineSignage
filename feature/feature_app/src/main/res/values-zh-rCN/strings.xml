@@ -167,4 +167,5 @@
     <string name="help_display_home_description">专用展示设备可将 Local Signage 设为默认主屏幕，之后按主屏幕键会进入本应用。开机并解锁后，系统可进入应用；开启“启动后恢复播放”时会恢复展示。需要返回原桌面时，可在系统的默认主屏幕设置中切换。受管理设备可能限制此选项。</string>
     <string name="help_display_home_action">主屏幕应用设置</string>
     <string name="help_background_settings_action">自启动与后台设置</string>
+  <string name="pairing_preview_demo">预览演示画面</string>
 </resources>

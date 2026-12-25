@@ -291,6 +291,20 @@
                                 android:text="@string/pairing_network_action"
                                 android:textColor="@color/pairing_accent"
                                 android:textSize="12sp" />
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/preview_demo_button"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:minHeight="48dp"
+                                android:minWidth="48dp"
+                                android:maxLines="2"
+                                android:text="@string/pairing_preview_demo"
+                                android:textColor="@color/pairing_accent"
+                                android:textSize="12sp"
+                                android:visibility="gone"
+                                app:strokeColor="@color/pairing_accent" />
                         </LinearLayout>
                         <TextView
                             android:id="@+id/pairing_hotspot_info"

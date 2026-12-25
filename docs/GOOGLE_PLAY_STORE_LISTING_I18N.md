@@ -1,4 +1,4 @@
-# Google Play Store Multi-Language Listing (8 Locales, ASO v3)
+# Google Play Store Multi-Language Listing (12 Locales, ASO v3)
 
 > 对应 `app/src/main/res/xml/locales_config.xml` 支持的全部 8 种语言：`en-US`、`zh-CN`、`ja-JP`、`ko-KR`、`de-DE`、`es-ES`、`fr-FR`、`pt-BR`。
 > 全部 8 个语种均已通过 `google-play-aso` `validate-copy` 字符上限校验（Title ≤ 30、Short Description ≤ 80、Full Description ≤ 4000），并对齐 `v1.5.4` 真实源码能力（本地离线播放、无云端账号、Android 8+ 本地热点、双区布局 `MAIN_WITH_SIDEBAR`、周排期与离线备份、多屏 LAN 分组协同、可选 Home/Kiosk 主屏、7 天试用与订阅/买断授权说明）。
@@ -385,4 +385,219 @@ R: Sim. Mídias locais, playlists e agendamentos rodam offline direto do aparelh
 
 P: Preciso de software no PC ou conta na nuvem?
 R: Não. Tudo é controlado pelo navegador no mesmo Wi-Fi local.
+```
+
+---
+
+## 9. Español (Latinoamérica / es-419)
+
+- **Title (29/30)**:
+  `LocalSignage: Digital Signage`
+- **Short Description (75/80)**:
+  `Señalización digital offline, kiosco y menú Android. Control LAN, sin nube.`
+- **Full Description (3569/4000)**:
+```text
+Convierte tablets Android, pantallas comerciales y dispositivos compatibles en un reproductor confiable y local-first de señalización digital, pantalla kiosco y menú digital con LocalSignage.
+
+Ideal para restaurantes, cafeterías, tiendas, hoteles, clínicas y oficinas, reproduce desde almacenamiento local sin cuentas en la nube ni pantallas negras cuando falla internet.
+
+POR QUÉ ELEGIR LOCALSIGNAGE (LOCAL-FIRST Y OFFLINE)
+• Reproducción local real: Imágenes, videos HD/4K (según hardware del equipo), paquetes HTML5 y listas se guardan y reproducen sin internet.
+• Sin cuenta ni nube: Cero registros y cero subidas externas; tu contenido comercial permanece en tu red local.
+• Hotspot local de respaldo: ¿Sin router Wi-Fi? En dispositivos Android 8+ compatibles, activa un hotspot local para conectar y actualizar pantallas.
+
+CONFIGURACIÓN EN 3 PASOS (SIN SOFTWARE DE PC)
+1. Abre LocalSignage en la pantalla para ver el código QR, la IP local y el código de vinculación de 6 dígitos.
+2. Escanea el QR o abre la dirección local en el navegador de tu celular, tablet o PC en el mismo Wi-Fi.
+3. Sube archivos, crea escenas, listas u horarios y pulsa Reproducir; luego puedes cerrar el navegador.
+
+MULTIFORMATO, DISEÑO DOBLE ZONA Y HORARIOS
+• Presentaciones de imágenes: JPG, PNG, WebP, GIF, BMP y AVIF con duración, ajuste/recorte, fondo desenfocado (Android 12+) y transiciones (fade, slide, zoom).
+• Videos en bucle: MP4, WebM, MKV y MOV con aceleración por hardware vía Media3, volumen, silencio y velocidad.
+• Textos desplazables y banners: Avisos en pantalla completa y tickers con fuentes, colores y velocidad configurables.
+• Pantalla completa y doble zona: Plantilla Principal + Barra lateral (Main + Sidebar) para combinar video o póster con información lateral.
+• HTML5 y paneles web: Paquetes locales HTML5/ZIP o páginas HTTPS de intranet con recarga automática opcional.
+• Transmisiones locales: HLS (.m3u8), MPEG-DASH (.mpd) y RTSP.
+• Horarios y respaldo offline: Programación semanal por franjas, orientación vertical/horizontal y exportación/importación offline de proyectos.
+
+GESTIÓN MULTIPANTALLA EN LAN
+Descubre y vincula varias pantallas en tu red local mediante NSD/mDNS o respaldo UDP. Organiza grupos de dispositivos, monitorea el estado en vivo y asigna listas por pantalla.
+
+CONFIABILIDAD COMERCIAL 24/7
+Servicio en primer plano, modo lanzador Home/Kiosco opcional, reinicio automático al encender (sujeto a políticas de Android/fabricante), pantalla siempre activa, modo inmersivo, registros de operación y recuperación automática ante errores.
+
+PRUEBA, SUSCRIPCIÓN PRO Y LICENCIA VITALICIA
+• Prueba completa de 7 días: Evalúa todas las funciones desde el primer inicio sin tarjeta.
+• Modo básico posterior: El contenido existente sigue reproduciéndose; los nuevos elementos se limitan a reproducción básica de imagen/video (hasta 10 archivos y 1 lista básica).
+• Mejora Pro opcional: Desbloquea todas las funciones mediante suscripción mensual/anual en Google Play o compra única vitalicia (Lifetime).
+• Términos de licencia: Las compras se vinculan a tu cuenta de Google y se restauran en equipos compatibles. Las suscripciones requieren verificación periódica con Google Play (hasta 7 días de margen offline); para uso offline prolongado recomendamos Lifetime.
+
+PREGUNTAS FRECUENTES
+P: ¿Funciona la reproducción sin internet?
+R: Sí. Los archivos locales, listas y horarios se reproducen offline desde el dispositivo.
+
+P: ¿Necesito software de PC o cuenta en la nube?
+R: No. Todo se gestiona desde cualquier navegador en el mismo Wi-Fi local.
+```
+
+
+---
+
+## 10. Español (Estados Unidos / es-US)
+
+- **Title (29/30)**:
+  `LocalSignage: Digital Signage`
+- **Short Description (75/80)**:
+  `Señalización digital offline, kiosco y menú Android. Control LAN, sin nube.`
+- **Full Description (3569/4000)**:
+```text
+Convierte tablets Android, pantallas comerciales y dispositivos compatibles en un reproductor confiable y local-first de señalización digital, pantalla kiosco y menú digital con LocalSignage.
+
+Ideal para restaurantes, cafeterías, tiendas, hoteles, clínicas y oficinas, reproduce desde almacenamiento local sin cuentas en la nube ni pantallas negras cuando falla internet.
+
+POR QUÉ ELEGIR LOCALSIGNAGE (LOCAL-FIRST Y OFFLINE)
+• Reproducción local real: Imágenes, videos HD/4K (según hardware del equipo), paquetes HTML5 y listas se guardan y reproducen sin internet.
+• Sin cuenta ni nube: Cero registros y cero subidas externas; tu contenido comercial permanece en tu red local.
+• Hotspot local de respaldo: ¿Sin router Wi-Fi? En dispositivos Android 8+ compatibles, activa un hotspot local para conectar y actualizar pantallas.
+
+CONFIGURACIÓN EN 3 PASOS (SIN SOFTWARE DE PC)
+1. Abre LocalSignage en la pantalla para ver el código QR, la IP local y el código de vinculación de 6 dígitos.
+2. Escanea el QR o abre la dirección local en el navegador de tu celular, tablet o PC en el mismo Wi-Fi.
+3. Sube archivos, crea escenas, listas u horarios y pulsa Reproducir; luego puedes cerrar el navegador.
+
+MULTIFORMATO, DISEÑO DOBLE ZONA Y HORARIOS
+• Presentaciones de imágenes: JPG, PNG, WebP, GIF, BMP y AVIF con duración, ajuste/recorte, fondo desenfocado (Android 12+) y transiciones (fade, slide, zoom).
+• Videos en bucle: MP4, WebM, MKV y MOV con aceleración por hardware vía Media3, volumen, silencio y velocidad.
+• Textos desplazables y banners: Avisos en pantalla completa y tickers con fuentes, colores y velocidad configurables.
+• Pantalla completa y doble zona: Plantilla Principal + Barra lateral (Main + Sidebar) para combinar video o póster con información lateral.
+• HTML5 y paneles web: Paquetes locales HTML5/ZIP o páginas HTTPS de intranet con recarga automática opcional.
+• Transmisiones locales: HLS (.m3u8), MPEG-DASH (.mpd) y RTSP.
+• Horarios y respaldo offline: Programación semanal por franjas, orientación vertical/horizontal y exportación/importación offline de proyectos.
+
+GESTIÓN MULTIPANTALLA EN LAN
+Descubre y vincula varias pantallas en tu red local mediante NSD/mDNS o respaldo UDP. Organiza grupos de dispositivos, monitorea el estado en vivo y asigna listas por pantalla.
+
+CONFIABILIDAD COMERCIAL 24/7
+Servicio en primer plano, modo lanzador Home/Kiosco opcional, reinicio automático al encender (sujeto a políticas de Android/fabricante), pantalla siempre activa, modo inmersivo, registros de operación y recuperación automática ante errores.
+
+PRUEBA, SUSCRIPCIÓN PRO Y LICENCIA VITALICIA
+• Prueba completa de 7 días: Evalúa todas las funciones desde el primer inicio sin tarjeta.
+• Modo básico posterior: El contenido existente sigue reproduciéndose; los nuevos elementos se limitan a reproducción básica de imagen/video (hasta 10 archivos y 1 lista básica).
+• Mejora Pro opcional: Desbloquea todas las funciones mediante suscripción mensual/anual en Google Play o compra única vitalicia (Lifetime).
+• Términos de licencia: Las compras se vinculan a tu cuenta de Google y se restauran en equipos compatibles. Las suscripciones requieren verificación periódica con Google Play (hasta 7 días de margen offline); para uso offline prolongado recomendamos Lifetime.
+
+PREGUNTAS FRECUENTES
+P: ¿Funciona la reproducción sin internet?
+R: Sí. Los archivos locales, listas y horarios se reproducen offline desde el dispositivo.
+
+P: ¿Necesito software de PC o cuenta en la nube?
+R: No. Todo se gestiona desde cualquier navegador en el mismo Wi-Fi local.
+```
+
+
+---
+
+## 11. Русский (ru-RU)
+
+- **Title (29/30)**:
+  `LocalSignage: Digital Signage`
+- **Short Description (80/80)**:
+  `Офлайн плеер digital signage, киоск и меню-борд для Android. По LAN, без облака.`
+- **Full Description (3403/4000)**:
+```text
+Превратите планшеты Android, коммерческие экраны и совместимые медиаприставки в надежный локальный плеер Digital Signage, киоск и цифровое меню-борд с LocalSignage.
+
+Создано для ресторанов, кафе, магазинов, отелей, клиник и офисов: контент воспроизводится из локальной памяти без облачных аккаунтов и черных экранов при обрыве интернета.
+
+ПОЧЕМУ LOCALSIGNAGE (LOCAL-FIRST И ОФЛАЙН)
+• Настоящее офлайн-воспроизведение: Изображения, HD/4K видео (зависит от устройства), HTML5-пакеты и плейлисты хранятся на устройстве и работают без интернета.
+• Без облака и аккаунтов: Никакой регистрации и загрузки медиа в облако — контент остается в вашей локальной сети.
+• Локальная точка доступа: Нет Wi-Fi роутера? На совместимых устройствах Android 8+ запустите локальную точку доступа для подключения и обновления экрана.
+
+НАСТРОЙКА ЗА 3 ШАГА (БЕЗ ПРОГРАММ НА ПК)
+1. Откройте LocalSignage на экране — появятся QR-код, локальный IP и 6-значный код сопряжения.
+2. Отсканируйте QR-код или откройте локальный адрес в браузере телефона, планшета или ПК в той же сети Wi-Fi.
+3. Загрузите медиа, создайте сцены, плейлисты или расписание и нажмите «Воспроизвести» — браузер можно закрыть.
+
+ФОРМАТЫ, ДВУХЗОННЫЙ МАКЕТ И РАСПИСАНИЕ
+• Слайд-шоу: JPG, PNG, WebP, GIF, BMP, AVIF с длительностью, режимами масштабирования, размытием фона (Android 12+) и переходами (fade, slide, zoom).
+• Видео по кругу: Аппаратное воспроизведение MP4, WebM, MKV, MOV через Media3 с громкостью, отключением звука и скоростью.
+• Бегущая строка и оверлеи: Полноэкранные объявления и тикеры с настройкой шрифта, цвета и скорости.
+• Полный экран и две зоны: Шаблон «Основной экран + боковая панель» (Main + Sidebar) для совместного показа видео и доп. информации.
+• HTML5 и веб-дашборды: Локальные HTML5/ZIP пакеты и HTTPS-страницы интрасети с автообновлением.
+• Локальные трансляции: Потоки HLS (.m3u8), MPEG-DASH (.mpd) и RTSP.
+• Расписание и бэкап: Еженедельное расписание по времени, портретная/альбомная ориентация и офлайн экспорт/импорт проектов.
+
+УПРАВЛЕНИЕ НЕСКОЛЬКИМИ ЭКРАНАМИ ПО LAN
+Обнаруживайте и подключайте экраны в локальной сети через NSD/mDNS или UDP. Объединяйте устройства в группы, следите за статусом и назначайте отдельные плейлисты.
+
+КОММЕРЧЕСКАЯ НАДЕЖНОСТЬ 24/7
+Служба переднего плана, опциональный режим Home/Kiosk лаунчера, автозапуск после перезагрузки (зависит от политики Android/производителя), запрет сна, полноэкранный режим, журналы и автовосстановление при ошибках.
+
+ПРОБНЫЙ ПЕРИОД, PRO-ПОДПИСКА И ПОЖИЗНЕННАЯ ЛИЦЕНЗИЯ
+• 7 дней полного доступа: Тестируйте все функции сразу после первого запуска без привязки карты.
+• Базовый режим после триала: Существующий контент продолжает воспроизводиться; новые загрузки ограничены базовым показом фото/видео (до 10 файлов и 1 базовый плейлист).
+• Опциональный Pro: Разблокируйте все функции через месячную/годовую подписку Google Play или разовую покупку Lifetime.
+• Условия лицензии: Покупки привязаны к аккаунту Google и восстанавливаются на совместимых устройствах. Подписке нужна периодическая проверка Google Play (офлайн-льгота до 7 дней); для долгой автономной работы рекомендуем Lifetime.
+
+ЧАСТЫЕ ВОПРОСЫ
+В: Работает ли воспроизведение без интернета?
+О: Да. Локальные медиа, плейлисты и расписание работают офлайн прямо с устройства.
+
+В: Нужна ли программа на ПК или облачный аккаунт?
+О: Нет. Всё управление идет через обычный браузер в той же локальной сети Wi-Fi.
+```
+
+
+---
+
+## 12. Bahasa Indonesia (id)
+
+- **Title (29/30)**:
+  `LocalSignage: Digital Signage`
+- **Short Description (79/80)**:
+  `Pemutar digital signage offline, kios & menu board Android. Kontrol LAN, lokal.`
+- **Full Description (3356/4000)**:
+```text
+Ubah tablet Android, layar komersial, dan media box yang kompatibel menjadi pemutar digital signage lokal, layar kios, dan papan menu digital yang andal dengan LocalSignage.
+
+Dirancang untuk restoran, kafe, toko ritel, hotel, klinik, dan lobi kantor, LocalSignage memutar konten dari penyimpanan lokal tanpa akun cloud atau layar hitam saat internet putus.
+
+MENGAPA LOCALSIGNAGE (LOCAL-FIRST & OFFLINE)
+• Pemutaran Lokal Sejati: Gambar, video HD/4K (tergantung perangkat), paket HTML5, dan playlist tersimpan di perangkat dan berjalan lancar tanpa internet.
+• Tanpa Akun & Tanpa Cloud: Tanpa pendaftaran dan tanpa unggah ke server luar; konten bisnis tetap di jaringan lokal Anda.
+• Hotspot Lokal Cadangan: Tidak ada router Wi-Fi? Aktifkan hotspot lokal di perangkat Android 8+ yang kompatibel untuk terhubung dan memperbarui layar.
+
+ATUR DALAM 3 LANGKAH (TANPA SOFTWARE PC)
+1. Buka LocalSignage di layar untuk menampilkan kode QR, IP lokal, dan kode pairing 6 digit.
+2. Pindai QR atau buka alamat lokal di browser HP, tablet, atau PC pada Wi-Fi yang sama.
+3. Unggah media, buat scene, playlist, atau jadwal lalu tekan Putar—setelah itu browser boleh ditutup.
+
+MULTI-FORMAT, TATA LETAK 2 ZONA & JADWAL
+• Slideshow Gambar: JPG, PNG, WebP, GIF, BMP, AVIF dengan durasi, mode fit/crop, latar blur (Android 12+), dan transisi (fade, slide, zoom).
+• Loop Video: Pemutaran MP4, WebM, MKV, MOV berakselerasi perangkat keras via Media3 dengan kontrol volume, bisu, dan kecepatan.
+• Teks Berjalan & Overlay: Pengumuman layar penuh dan ticker dengan font, warna, dan kecepatan kustom.
+• Layar Penuh & 2 Zona: Template Utama + Sidebar (Main + Sidebar) untuk memadukan video/poster dengan info samping.
+• HTML5 & Dashboard Web: Paket lokal HTML5/ZIP atau halaman intranet HTTPS dengan muat ulang otomatis.
+• Siaran Langsung Lokal: Putar stream HLS (.m3u8), MPEG-DASH (.mpd), dan RTSP.
+• Jadwal & Cadangan Offline: Jadwal mingguan, orientasi potret/lanskap, serta ekspor/impor proyek offline.
+
+MANAJEMEN MULTI-LAYAR VIA LAN
+Temukan dan pasangkan banyak layar di jaringan lokal lewat NSD/mDNS atau cadangan UDP. Kelola grup perangkat, pantau status langsung, dan kirim playlist khusus per layar.
+
+KEANDALAN KOMERSIAL 24/7
+Layanan latar depan, mode launcher Home/Kios opsional, mulai otomatis saat boot (mengikuti kebijakan Android/pabrikan), layar tetap menyala, layar penuh imersif, log operasi, dan pemulihan kesalahan otomatis.
+
+UJI COBA, LANGGANAN PRO & LISENSI SEUMUR HIDUP
+• Uji Coba Penuh 7 Hari: Coba semua fitur sejak pertama dibuka tanpa kartu pembayaran.
+• Mode Dasar Setelahnya: Konten yang ada tetap diputar; penambahan baru dibatasi untuk gambar/video dasar (hingga 10 media dan 1 playlist dasar).
+• Upgrade Pro Opsional: Buka semua fitur lewat langganan bulanan/tahunan Google Play atau pembelian sekali bayar Lifetime.
+• Ketentuan Lisensi: Pembelian terikat akun Google Anda dan dapat dipulihkan di perangkat yang kompatibel. Langganan memerlukan verifikasi berkala Google Play (masa tenggang offline hingga 7 hari); untuk operasional offline jangka panjang disarankan Lifetime.
+
+TANYA JAWAB
+T: Apakah pemutaran bisa berjalan tanpa internet?
+J: Ya. Media lokal, playlist, dan jadwal diputar secara offline langsung dari perangkat.
+
+T: Perlu software PC atau akun cloud?
+J: Tidak. Semua dikelola dari browser web standar di jaringan Wi-Fi lokal yang sama.
 ```

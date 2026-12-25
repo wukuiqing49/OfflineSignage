@@ -13,6 +13,7 @@ import androidx.activity.viewModels
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
+import com.wkq.google.GoogleKit
 import com.wkq.google.billing.GoogleProduct
 import com.wkq.localsignage.feature.app.R
 import com.wkq.localsignage.feature.app.databinding.ActivityBillingBinding
@@ -36,6 +37,7 @@ class BillingActivity : SignageActivity<ActivityBillingBinding>() {
     private var purchaseInFlight = false
 
     override fun initView() {
+        GoogleKit.firebase.logEvent("billing_screen_opened")
         ViewCompat.setAccessibilityHeading(binding.planSectionTitle, true)
         // 三档套餐共用完整内容宽度；宽屏并排，窄屏逐项堆叠。
         binding.toolbar.wrapTitle()

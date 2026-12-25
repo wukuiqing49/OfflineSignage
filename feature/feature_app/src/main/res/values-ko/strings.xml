@@ -167,4 +167,5 @@
     <string name="help_display_home_description">전용 기기에서는 Local Signage를 기본 홈 앱으로 선택할 수 있습니다. 이후 홈 버튼을 누르면 이 앱이 열립니다. 기기 시작 및 잠금 해제 후 시스템이 앱을 열 수 있으며, 시작 시 재생 복원이 켜져 있으면 재생을 복원합니다. 이전 홈 화면으로 돌아가려면 시스템 설정에서 기본 홈 앱을 변경하세요. 관리되는 기기는 이 선택이 제한될 수 있습니다.</string>
     <string name="help_display_home_action">홈 앱 설정</string>
     <string name="help_background_settings_action">자동 시작 및 백그라운드 설정</string>
+  <string name="pairing_preview_demo">데모 미리보기</string>
 </resources>

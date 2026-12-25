@@ -29,11 +29,13 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.wkq.localsignage.databinding.ActivityMainBinding
 import com.wkq.localsignage.feature.app.model.PlaybackListener
+import com.wkq.localsignage.feature.app.model.ResourceKind
 import com.wkq.localsignage.feature.app.R as FeatureAppR
 import com.wkq.localsignage.feature.app.model.SignageState
 import com.wkq.localsignage.feature.app.player.SignagePlaybackController
 import com.wkq.localsignage.feature.app.player.SignagePlaybackViews
 import com.wkq.localsignage.feature.app.runtime.SignageRuntime
+import com.wkq.google.GoogleKit
 import com.wkq.localsignage.monetization.EntitlementState
 import com.wkq.localsignage.monetization.EntitlementType
 import com.wkq.localsignage.monetization.MonetizationRepository
@@ -146,6 +148,7 @@ class MainActivity : SignageActivity<ActivityMainBinding>(), PlaybackListener {
             }
         }
         binding.openHotspotSettingsButton.setOnClickListener { showNetworkOptions() }
+        binding.previewDemoButton.setOnClickListener { startDemoPreview() }
         binding.openBillingRow.setOnClickListener {
             startActivity(Intent(this, BillingActivity::class.java))
         }
@@ -300,6 +303,7 @@ class MainActivity : SignageActivity<ActivityMainBinding>(), PlaybackListener {
         if (!hasContent) pairingManuallyOpened = false
         val showPairing = !hasContent || pairingManuallyOpened
         binding.pairingPanel.visibility = if (showPairing) View.VISIBLE else View.GONE
+        binding.previewDemoButton.visibility = if (!hasContent) View.VISIBLE else View.GONE
         binding.playbackRoot.setBackgroundColor(
             if (showPairing) ContextCompat.getColor(this, FeatureAppR.color.pairing_background)
             else android.graphics.Color.BLACK
@@ -368,12 +372,36 @@ class MainActivity : SignageActivity<ActivityMainBinding>(), PlaybackListener {
         // A manually opened control panel must never present a stale pairing credential.
         SignageRuntime.issuePairingToken()
         updateContentMode()
+        GoogleKit.firebase.logEvent("pairing_panel_opened")
+        if (SignageRuntime.resources().isNotEmpty()) {
+            pairingHandler.postDelayed({
+                if (!isFinishing && !isDestroyed && binding.pairingPanel.isVisible) {
+                    GoogleKit.rate.showIfNeeded(this, minDays = 3)
+                }
+            }, 600L)
+        }
     }
 
     private fun closePairingPanel() {
         if (SignageRuntime.resources().isEmpty()) return
         pairingManuallyOpened = false
         updateContentMode()
+    }
+
+    private fun startDemoPreview() {
+        runCatching {
+            val resource = SignageRuntime.saveVirtualResource(
+                name = "Demo Menu Board",
+                kind = ResourceKind.WEB,
+                sourceUri = null,
+                content = DEMO_MENU_HTML,
+                refreshIntervalMs = null
+            )
+            SignagePlaybackController.applyCommand("PLAY", resourceId = resource.id)
+            pairingManuallyOpened = false
+            updateContentMode()
+            GoogleKit.firebase.logEvent("demo_preview_started")
+        }
     }
 
     private fun openHotspotSettings() {
@@ -695,5 +723,6 @@ class MainActivity : SignageActivity<ActivityMainBinding>(), PlaybackListener {
     private companion object {
         const val PAIRING_REFRESH_INTERVAL_MS = 5_000L
         const val PLAYBACK_CONTROLS_TIMEOUT_MS = 4_000L
+        const val DEMO_MENU_HTML = """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:100%;height:100%;overflow:hidden;font-family:sans-serif;background:linear-gradient(135deg,#0f2f24,#071411);color:#f8fafc;display:flex;align-items:center;justify-content:center;padding:4vw}.board{width:100%;max-width:1100px;display:grid;grid-template-columns:1.5fr 1fr;gap:3vw;background:rgba(15,23,42,.55);border:2px solid rgba(52,211,153,.35);border-radius:24px;padding:4vw}.kicker{font-size:1.8vw;letter-spacing:.18em;color:#fbbf24;font-weight:700}.title{font-size:4.4vw;font-weight:800;margin:.6vw 0 2vw}.row{display:flex;justify-content:space-between;padding:1.2vw 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:2.4vw}.price{color:#fbbf24;font-weight:800}.side{background:rgba(16,185,129,.12);border:1px solid rgba(52,211,153,.4);border-radius:18px;padding:3vw;display:flex;flex-direction:column;justify-content:space-between}.deal{font-size:5vw;font-weight:800;color:#fbbf24;margin:1.5vw 0}.hint{font-size:1.5vw;color:#a7f3d0;margin-top:2vw}</style></head><body><div class="board"><div><div class="kicker">LOCAL SIGNAGE · OFFLINE DEMO</div><div class="title">ARTISAN COFFEE</div><div class="row"><span>Espresso</span><span class="price">$4.00</span></div><div class="row"><span>Cafe Latte</span><span class="price">$5.50</span></div><div class="row"><span>Cold Brew</span><span class="price">$5.00</span></div><div class="row" style="border:none"><span>Butter Croissant</span><span class="price">$4.50</span></div></div><div class="side"><div><div class="kicker">MORNING COMBO</div><div style="font-size:2.6vw;font-weight:800;margin-top:1vw">Latte + Croissant</div><div class="deal">$8.90</div><div style="font-size:1.7vw;color:#d1fae5">Daily 07:00 – 11:00</div></div><div class="hint">Tap screen anytime to open pairing &amp; upload your own media.</div></div></div></body></html>"""
     }
 }
